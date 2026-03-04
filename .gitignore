@@ -1,0 +1,18 @@
+# Python environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Notes data and config
+/data/
+notion_databases.json
+
+# Flutter web build
+web_app/build/
+web_app/.dart_tool/
+web_app/.flutter-plugins
+web_app/.flutter-plugins-dependencies
+
+# Flutter
+web_app/.fvm/
